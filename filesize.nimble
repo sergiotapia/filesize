@@ -3,7 +3,7 @@
 version       = "2.0.0"
 author        = "Sergio Tapia"
 description   = "A Nim package to convert filesizes into other units, and turns filesizes into human readable strings."
-license       = "MIT"
+license       = "LicenseRef-MITNC-1.0"
 srcDir        = "src"
 
 
